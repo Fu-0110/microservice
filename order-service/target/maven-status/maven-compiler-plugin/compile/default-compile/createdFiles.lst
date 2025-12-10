@@ -1,0 +1,4 @@
+com\example\orderservice\MemberClient.class
+com\example\orderservice\ProductClient.class
+com\example\orderservice\OrderServiceApplication.class
+com\example\orderservice\OrderController.class
