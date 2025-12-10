@@ -1,0 +1,28 @@
+# 編譯輸出目錄
+/target/
+**/target/
+
+# 依賴快取
+/.mvn/
+/.mvn/wrapper/maven-wrapper.jar
+!/.mvn/wrapper/maven-wrapper.properties
+
+# 忽略 IntelliJ IDEA 設定檔
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# 忽略日誌與暫存檔
+*.log
+*.tmp
+*.swp
+*.bak
+*.~*
+
+# 忽略打包成品
+*.jar
+*.war
+*.zip
+*.tar.gz
